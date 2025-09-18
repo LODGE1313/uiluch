@@ -1,0 +1,26 @@
+{
+  "name": "luchit-interface-builder",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-grid-layout": "latest",
+    "react-resizable": "latest",
+    "react-dnd": "latest",
+    "react-dnd-html5-backend": "latest",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {
+    "tailwindcss": "latest",
+    "postcss": "latest",
+    "autoprefixer": "latest",
+    "vite": "latest",
+    "@vitejs/plugin-react": "latest"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
